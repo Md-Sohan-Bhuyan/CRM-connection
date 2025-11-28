@@ -55,7 +55,7 @@ const Navbar = ({ isLoggedIn = false, user = null }) => {
           <div className="flex items-center space-x-3">
             <FaChartLine className="text-2xl text-white" />
             <span className="text-white text-xl font-bold tracking-wide">
-              CRM Pro
+              CRM Connection
             </span>
           </div>
 
